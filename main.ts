@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "Twenty years I have steamed your rice perfectly, and you still lift my lid to peek — trust me just once, and let steam finish its job.";
+const LINE = "Twenty years I have steamed your rice perfectly, and you still lift my lid to peek — trust me just once, and let the steam finish its job.";
 const MAX_CHARS = 140;
 
 const text = LINE.trim();
